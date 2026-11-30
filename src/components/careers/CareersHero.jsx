@@ -77,7 +77,7 @@ export default function CareersHero() {
               View Open Positions <ArrowRight size={15} />
             </a>
             <a
-              href="tel:+18255835070"
+              href="tel:+14034932789"
               className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full border-2 border-[#0D1D46]/20
                          text-[#0D1D46] font-heading font-700 text-sm tracking-wide
                          hover:border-secondary hover:text-secondary transition-all duration-300"

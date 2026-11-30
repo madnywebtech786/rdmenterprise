@@ -215,7 +215,7 @@ export default function Navbar() {
           {/* Desktop CTA */}
           <div className="hidden lg:flex items-center gap-3">
             <a
-              href="tel:+18255835070"
+              href="tel:+14034932789"
               className="flex items-center gap-2 px-4 py-2 rounded-full border border-secondary/30 text-secondary font-body font-600 text-sm hover:bg-secondary/5 transition-colors"
             >
               <Phone size={14} />
@@ -381,11 +381,11 @@ export default function Navbar() {
 
             <div className="mt-auto flex flex-col gap-3 pt-8">
               <a
-                href="tel:+18255835070"
+                href="tel:+14034932789"
                 className="flex items-center justify-center gap-2 py-4 rounded-xl bg-white/10 text-white font-heading font-700 text-lg"
               >
                 <Phone size={18} />
-                +1 (825) 583-5070
+                +1 (403) 493-2789
               </a>
               <Link
                 href="/contact"

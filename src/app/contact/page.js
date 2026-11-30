@@ -21,7 +21,7 @@ export const metadata = {
   openGraph: {
     title: "Contact RDM enterprise | Free Moving Quote – Calgary",
     description:
-      "Get a free quote for moving, junk removal, packing, or jobsite labour in Calgary. We reply within 2 hours. Call +1 (825) 583-5070.",
+      "Get a free quote for moving, junk removal, packing, or jobsite labour in Calgary. We reply within 2 hours. Call +1 (403) 493-2789.",
     url: `${BASE_URL}/contact`,
     images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Contact RDM enterprise Calgary" }],
   },

@@ -110,7 +110,7 @@ export default function CTA() {
                 <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
               </a>
               <a
-                href="tel:+16471234567"
+                href="tel:+14034932789"
                 className="group flex items-center justify-center gap-3 px-8 py-4 rounded-full border border-white/25 text-white
                            font-heading font-700 text-base hover:bg-white/10 hover:border-white/40 transition-all duration-300
                            hover:-translate-y-0.5"

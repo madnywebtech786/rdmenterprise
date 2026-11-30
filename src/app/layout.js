@@ -98,7 +98,7 @@ const jsonLd = {
   description:
     "Calgary's trusted full-service moving company offering residential moving, commercial moving, office moving, packing and unpacking, eco-friendly junk removal, and jobsite labour at $100/hr.",
   url: BASE_URL,
-  telephone: "+18255835070",
+  telephone: "+14034932789",
   email: "info@rdmenterprise.ca",
   logo: `${BASE_URL}/images/logo.png`,
   image: `${BASE_URL}/og-image.jpg`,

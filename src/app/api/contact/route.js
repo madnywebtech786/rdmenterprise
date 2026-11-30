@@ -191,7 +191,7 @@ function buildEmailHtml({ name, email, phone, service, message, movingDate, pick
           <td style="padding:24px 40px;text-align:center;">
             <p style="margin:0;font-family:'Segoe UI',sans-serif;font-size:12px;color:#9b8f80;">
               RDM enterprise &nbsp;|&nbsp; Calgary, AB &nbsp;|&nbsp;
-              <a href="tel:+18255835070" style="color:#DF5B10;text-decoration:none;">+1 (825) 583-5070</a>
+              <a href="tel:+14034932789" style="color:#DF5B10;text-decoration:none;">+1 (403) 493-2789</a>
             </p>
           </td>
         </tr>

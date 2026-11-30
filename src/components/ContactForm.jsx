@@ -13,7 +13,7 @@ const JUNK_SERVICES     = ["Junk Removal"];
 const DELIVERY_SERVICES = ["Delivery Service"];
 
 const contactInfo = [
-  { icon: Phone,  label: "Phone",        value: "+1 (825) 583-5070",      href: "tel:+18255835070" },
+  { icon: Phone,  label: "Phone",        value: "+1 (403) 493-2789",      href: "tel:+14034932789" },
   { icon: Mail,   label: "Email",        value: "info@rdmenterprise.ca", href: "mailto:info@rdmenterprise.ca" },
   { icon: MapPin, label: "Service Area", value: "Calgary & Surrounding",  href: "#areas" },
   { icon: Clock,  label: "Hours",        value: "Mon–Sat: 7am–9pm",       href: null },

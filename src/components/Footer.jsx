@@ -91,8 +91,8 @@ export default function Footer() {
               {[
                 {
                   icon: Phone,
-                  text: "+1 (825) 583-5070",
-                  href: "tel:+18255835070",
+                  text: "+1 (403) 493-2789",
+                  href: "tel:+14034932789",
                 },
                 {
                   icon: Mail,

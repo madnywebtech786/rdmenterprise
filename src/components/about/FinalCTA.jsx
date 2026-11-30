@@ -5,7 +5,7 @@ import { motion, useInView } from "motion/react";
 import { ArrowRight, Phone, Mail, MapPin } from "lucide-react";
 
 const contactItems = [
-  { icon: Phone,  text: "+1 (825) 583-5070"        },
+  { icon: Phone,  text: "+1 (403) 493-2789"        },
   { icon: Mail,   text: "info@rdmenterprise.ca"   },
   { icon: MapPin, text: "Calgary, AB & Surrounding" },
 ];
@@ -75,7 +75,7 @@ export default memo(function FinalCTA() {
                 Get a Free Quote <ArrowRight size={16} />
               </a>
               <a
-                href="tel:+16471234567"
+                href="tel:+14034932789"
                 className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-white/10 border border-white/20
                            text-white font-heading font-700 text-sm tracking-wide hover:bg-white/18 transition-all duration-300"
               >
